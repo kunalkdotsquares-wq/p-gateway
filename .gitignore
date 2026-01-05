@@ -1,0 +1,54 @@
+# ===== Node =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== Environment variables =====
+.env
+.env.*
+!.env.example
+
+# ===== Build output =====
+dist/
+build/
+
+# ===== Runtime data =====
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ===== Coverage =====
+coverage/
+.nyc_output/
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===== Docker =====
+.dockerignore
+
+# ===== Stripe =====
+.stripe/
+stripe.log
+
+# ===== Temporary files =====
+tmp/
+temp/
+
+# ===== Database =====
+*.sqlite
+*.sqlite3
+
+# ===== Misc =====
+*.swp
+*.swo
